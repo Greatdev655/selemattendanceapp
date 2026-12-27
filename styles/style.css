@@ -15,6 +15,13 @@ body {
   background: var(--ground);
 }
 
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--ground);
+}
 .topbar {
   display: flex;
   align-items: center;
@@ -30,15 +37,15 @@ body {
 }
 
 /* head logo section  */
-.logo-container{
+.logo-container {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 5px;
-  padding: .5rem;
+  padding: 0.5rem;
 }
 
-.logo-img{
+.logo-img {
   width: 40px;
   height: 40px;
 }
@@ -52,13 +59,13 @@ button {
   background: #fff;
   border: 1.5px solid var(--ink);
   border-radius: 8px;
-  transition: all .4s ease-in-out;
+  transition: all 0.4s ease-in-out;
 }
 
-button:hover{
-    color: var(--ground);
-    background-color: var(--accent);
-    border: none;
+button:hover {
+  color: var(--ground);
+  background-color: var(--accent);
+  border: none;
 }
 
 main {
@@ -92,19 +99,21 @@ main {
   background: #fff;
   border: 1.5px solid var(--line);
   border-radius: 10px;
-  transition: all .3s ease-in-out;
+  transition: all 0.3s ease-in-out;
 }
 
-.stuCount{
+/* card a:hover{
+  color: var(--ground);
+} */
+
+.stuCount {
   background-color: var(--accent);
   color: var(--ground);
-  padding: .25rem 2%;
+  padding: 0.25rem 2%;
   width: 100%;
   border-radius: 15px;
   text-align: center;
 }
-
-
 
 .card:hover {
   background-color: var(--accent);
@@ -112,9 +121,9 @@ main {
   border: none;
   transform: translateY(-10px);
   .stuCount:hover {
-  background-color: var(--ground);
-  color: var(--accent);
-}
+    background-color: var(--ground);
+    color: var(--accent);
+  }
 }
 .card-name {
   display: block;
@@ -126,19 +135,39 @@ main {
   color: var(--muted);
 }
 
+.student-row {
+  background-color: var(--accent);
+  color: var(--ground);
+  padding: 0.75rem 2%;
+  justify-content: center;   
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  width: 250px;
+  transition: all 0.4s ease-in-out;
+}
 
 
 
-@media screen  and (max-width:640px){
-  .topbar{
-    padding: .25rem;
+.student-row:hover {
+  transform: scale(1.05);
+}
+#message{
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 900;
+  font-size:x-large;
+}
+@media screen and (max-width: 640px) {
+  .topbar {
+    padding: 0.25rem;
   }
 
-  .topbar h1{
+  .topbar h1 {
     font-size: 15px;
   }
-  
-  .logo-img{
+
+  .logo-img {
     width: 30px;
     height: 30px;
   }
@@ -147,19 +176,30 @@ main {
     padding: 0 10px;
   }
 
-  .card-list{
+  .card-list {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 100%;
     gap: 10px;
   }
 
-  .card{
+  .student-row {
     width: 100%;
   }
 
-  .card:hover{
+  #message {
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 25px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card:hover {
     transform: translateY(0);
   }
 }

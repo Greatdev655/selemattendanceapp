@@ -172,8 +172,19 @@ function setMark(studentId, classId, date, isPresent) {
   }
 
   console.log(attendance);
- 
 }
+
+// helper function to be used in attendance.js
+function getClassById(id) {
+  const classArrays = classes;
+  return classArrays.find((classArray) => {
+    return classArray.id === id;
+  });
+}
+
+// console.log(getClassById("class_001"))
+
+
 
 // TESTING FUNCTIONS.
 
@@ -191,14 +202,5 @@ function setMark(studentId, classId, date, isPresent) {
 // // console.log(getFinalizedDates("class_001"));
 // // console.log(getStudentsByClass("class_001"));
 
-
-
-
-
-
-
-
-
 // data.js, add at the bottom
-export { classes, students, getStudentsByClass };
-
+export { classes, students, getStudentsByClass, getClassById };

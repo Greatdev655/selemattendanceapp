@@ -9,23 +9,25 @@ function renderClasses() {
   classes.forEach((cls) => {
     const card = document.createElement("li");
     card.classList.add("card");
+    const attendanceLink = document.createElement("a");
+    attendanceLink.href = `attendance.html?classId=${cls.id}`;
 
     const className = document.createElement("h2");
     const studentCount = document.createElement("p");
-    studentCount.classList.add('stuCount')
+    studentCount.classList.add("stuCount");
 
     className.textContent = cls.name;
     // dataId.textContent = cls.id;
     studentCount.textContent = `${getStudentsByClass(cls.id).length} pupils `;
 
-
-    card.appendChild(className);
+    attendanceLink.appendChild(className);
     // card.appendChild(dataId);
-    card.appendChild(studentCount);
+    attendanceLink.appendChild(studentCount);
+
+    card.appendChild(attendanceLink);
 
     classCard.appendChild(card);
   });
-  
 }
 
 renderClasses();
